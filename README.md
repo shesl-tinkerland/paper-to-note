@@ -7,6 +7,8 @@
 > 把论文 PDF 变成可回查、可复用、可沉淀的 `Markdown` 笔记。  
 > 先做论文类型路由，再进入对应轨道，帮你看清 `Figure` 论证链、实验 / 训练信息和原文证据。
 
+[点击在线体验](https://socialistic.ai/paper-to-note-9a99a6?utm_source=github_readme&utm_campaign=koc_skill_creator&utm_content=hyperlink)
+
 简体中文（当前） | [英文版](README.en.md)
 
 ## 1 分钟上手
