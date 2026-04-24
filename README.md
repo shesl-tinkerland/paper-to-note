@@ -9,6 +9,8 @@
 
 简体中文（当前） | [英文版](README.en.md)
 
+[点击在线体验](https://socialistic.ai/paper-to-note-9a99a6?utm_source=github_readme&utm_campaign=koc_skill_creator&utm_content=hyperlink)
+
 ## 1 分钟上手
 
 1. 把 `paper-to-note` 复制到 `Claude Code` 的 `skills` 目录
